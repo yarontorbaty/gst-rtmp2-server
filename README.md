@@ -64,5 +64,5 @@ LGPL-2.1-or-later
 
 ## Author
 
-Yaron Torbaty <yarontorbaty@gmail.com>
+MCR Box LLC
 
