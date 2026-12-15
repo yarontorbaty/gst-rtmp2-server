@@ -1,5 +1,5 @@
 /* GStreamer RTMP2 Server Source Element
- * Copyright (C) 2025 Yaron Torbaty <yarontorbaty@gmail.com>
+ * Copyright (C) 2025 MCR Box LLC
  *
  * This library is free software; you can redistribute it and/or
  * modify it under the terms of the GNU Library General Public
@@ -823,7 +823,7 @@ gst_rtmp2_server_src_class_init (GstRtmp2ServerSrcClass *klass)
       "RTMP2 Server Source",
       "Source/Network",
       "Receive audio/video stream from an RTMP client",
-      "Yaron Torbaty <yarontorbaty@gmail.com>");
+      "MCR Box LLC");
 
   gst_element_class_add_static_pad_template (gstelement_class, &src_template);
 
